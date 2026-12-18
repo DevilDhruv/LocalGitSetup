@@ -1,0 +1,9 @@
+*.class
+*.jar
+*.war
+target/
+build/
+.gradle/
+.idea/
+*.iml
+.DS_Store

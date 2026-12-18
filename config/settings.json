@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0.0",
+  "app_name": "LocalGitSetup",
+  "app_version": "1.0.0",
+  "default_branch": "main",
+  "preferred_editor": "",
+  "preferred_protocol": "https",
+  "preferred_package_manager": "auto",
+  "default_clone_dir": "",
+  "logging_level": "INFO",
+  "show_advanced_options": false,
+  "auto_run_diagnostics": false,
+  "preferred_github_host": "github.com"
+}

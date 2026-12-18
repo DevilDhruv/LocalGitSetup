@@ -1,0 +1,9 @@
+# LocalGitSetup recommended safe Git defaults (applied only with user approval)
+[init]
+    defaultBranch = main
+[pull]
+    rebase = false
+[fetch]
+    prune = true
+[diff]
+    colorMoved = default

@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0.0",
+  "windows": [
+    {
+      "id": "winget",
+      "name": "Windows Package Manager (winget)",
+      "git_pkg": "Git.Git",
+      "gh_pkg": "GitHub.cli",
+      "priority": 1
+    },
+    {
+      "id": "choco",
+      "name": "Chocolatey",
+      "git_pkg": "git",
+      "gh_pkg": "gh",
+      "priority": 2
+    },
+    {
+      "id": "scoop",
+      "name": "Scoop",
+      "git_pkg": "git",
+      "gh_pkg": "gh",
+      "priority": 3
+    }
+  ],
+  "linux": [
+    {
+      "id": "apt",
+      "name": "APT (Debian/Ubuntu)",
+      "git_pkg": "git",
+      "gh_pkg": "gh",
+      "needs_sudo": true
+    },
+    {
+      "id": "dnf",
+      "name": "DNF (Fedora/RHEL)",
+      "git_pkg": "git",
+      "gh_pkg": "gh",
+      "needs_sudo": true
+    },
+    {
+      "id": "pacman",
+      "name": "Pacman (Arch)",
+      "git_pkg": "git",
+      "gh_pkg": "github-cli",
+      "needs_sudo": true
+    },
+    {
+      "id": "zypper",
+      "name": "Zypper (openSUSE)",
+      "git_pkg": "git",
+      "gh_pkg": "gh",
+      "needs_sudo": true
+    },
+    {
+      "id": "apk",
+      "name": "APK (Alpine)",
+      "git_pkg": "git",
+      "gh_pkg": "github-cli",
+      "needs_sudo": true
+    }
+  ],
+  "macos": [
+    {
+      "id": "brew",
+      "name": "Homebrew",
+      "git_pkg": "git",
+      "gh_pkg": "gh",
+      "needs_sudo": false
+    },
+    {
+      "id": "xcode",
+      "name": "Apple Command Line Tools",
+      "git_pkg": "xcode-select",
+      "gh_pkg": "",
+      "needs_sudo": false
+    }
+  ]
+}

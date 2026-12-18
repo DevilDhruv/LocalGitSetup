@@ -1,0 +1,9 @@
+logs/session-*/
+backups/backup-*/
+reports/*
+!logs/.gitkeep
+!backups/.gitkeep
+!reports/.gitkeep
+*.zip
+.DS_Store
+Thumbs.db

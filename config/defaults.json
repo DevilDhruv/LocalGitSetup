@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.0.0",
+  "valid_protocols": [
+    "https",
+    "ssh"
+  ],
+  "valid_logging_levels": [
+    "DEBUG",
+    "INFO",
+    "WARN",
+    "ERROR"
+  ],
+  "valid_line_endings": {
+    "windows": "true",
+    "linux": "input",
+    "macos": "input"
+  },
+  "ssh_default_key_type": "ed25519",
+  "ssh_default_key_name": "id_ed25519_github",
+  "supported_licenses": [
+    "MIT",
+    "Apache-2.0",
+    "GPL-3.0",
+    "BSD-3-Clause",
+    "Unlicense"
+  ],
+  "supported_gitignore_templates": [
+    "General",
+    "Python",
+    "Node",
+    "Cpp",
+    "Java",
+    "Go",
+    "Rust"
+  ]
+}

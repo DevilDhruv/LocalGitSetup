@@ -1,0 +1,7 @@
+*.exe
+*.test
+*.out
+bin/
+vendor/
+.env
+.DS_Store

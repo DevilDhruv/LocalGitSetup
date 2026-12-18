@@ -1,0 +1,17 @@
+name: LocalGitSetup CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test-unix:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Bash syntax check
+        run: find . -name '*.sh' -exec bash -n {} +
+      - name: Run automated test suite
+        run: ./tests/test-runner.sh

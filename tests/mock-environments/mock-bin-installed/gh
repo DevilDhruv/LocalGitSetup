@@ -1,0 +1,11 @@
+#!/usr/bin/env bash
+case "${1:-}" in
+  --version) echo "gh version 2.68.0 (mock)" ;;
+  auth)
+    if [ "${2:-}" = "status" ]; then
+      echo "Logged in to github.com account mock-user (keyring)"
+      exit 0
+    fi
+    ;;
+esac
+exit 0
